@@ -1,0 +1,40 @@
+# Node
+node_modules
+npm-debug.log*
+pnpm-debug.log*
+yarn-error.log*
+.pnpm-store
+
+# Builds
+dist
+.next
+.turbo
+coverage
+build
+
+# Env
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Expo / React Native
+.expo
+.expo-shared
+*.apk
+*.apks
+*.aab
+*.ipa
+ios/Pods
+android/.gradle
+android/app/build
+
+# IDE
+.DS_Store
+.idea
+.vscode
+
+# Prisma
+prisma/*.db
+prisma/migrations/

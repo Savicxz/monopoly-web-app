@@ -1,0 +1,26 @@
+{
+  "name": "hybrid-monopoly",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@9.12.0",
+  "scripts": {
+    "dev": "concurrently \"pnpm --filter server dev\" \"pnpm --filter web dev\"",
+    "dev:all": "concurrently \"pnpm --filter server exec ts-node-dev --respawn --transpile-only src/main.ts\" \"pnpm --filter web exec next dev\" \"pnpm --filter mobile exec expo start\"",
+    "dev:server": "pnpm --filter server dev",
+    "dev:web": "pnpm --filter web dev",
+    "dev:mobile": "pnpm --filter mobile start",
+    "lint": "pnpm --recursive lint",
+    "test": "pnpm --recursive test",
+    "build": "pnpm --recursive build"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "turbo": "^2.1.2",
+    "typescript": "^5.4.5"
+  },
+  "pnpm": {
+    "overrides": {
+      "@types/react": "18.2.79"
+    }
+  }
+}

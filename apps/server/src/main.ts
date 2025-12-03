@@ -1,0 +1,12 @@
+import 'reflect-metadata';
+import { NestFactory } from '@nestjs/core';
+import { AppModule } from './app.module';
+
+async function bootstrap() {
+  const app = await NestFactory.create(AppModule, { cors: true });
+  const port = process.env.PORT ?? 4001;
+  await app.listen(port, '0.0.0.0');
+  console.log(`API running on http://localhost:${port}`);
+}
+
+bootstrap();
